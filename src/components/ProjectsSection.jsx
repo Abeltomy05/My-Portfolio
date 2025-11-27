@@ -14,14 +14,14 @@ const projects = [
   },
   {
     id: 2,
-    title: "E-commerce Platform",
+    title: "Green Mind",
     description:
       "Full-featured e-commerce platform with user authentication and payment processing.",
     image: "/projects/project2.jpg",
     tags: ["MERN", "REST", "RazorPay", "MVC", "Tailwind"],
-    demoUrl: "https://www.abeltomy.site/",
+    demoUrl: "https://greenmind.abeltomy.site/",
     githubUrl: "https://github.com/Abeltomy05/E-commerce-GreenMind-Backend",
-    message: "Currently backend not deployed.",
+    message: "",
   },
   {
     id: 3,
@@ -132,13 +132,12 @@ export const ProjectsSection = () => {
                     ))}
                   </div>
 
-                  <h3 className="text-xl font-semibold mb-1">{project.title}</h3>
-                  <p className="text-muted-foreground text-sm mb-4">
-                    {project.description}
-                  </p>
+                  <div className="flex items-center justify-between mb-2">
+                    <h3 className="text-xl font-semibold text-center w-full">
+                      {project.title}
+                    </h3>
 
-                  <div className="flex justify-between items-center">
-                    <div className="flex space-x-3">
+                    <div className="flex space-x-3 ml-3">
                       <a
                         href={project.demoUrl}
                         target="_blank"
@@ -146,6 +145,7 @@ export const ProjectsSection = () => {
                       >
                         <ExternalLink size={20} />
                       </a>
+
                       <a
                         href={project.githubUrl}
                         target="_blank"
@@ -155,6 +155,10 @@ export const ProjectsSection = () => {
                       </a>
                     </div>
                   </div>
+
+                  <p className="text-muted-foreground text-sm mb-4">
+                    {project.description}
+                  </p>
 
                   {project.message && (
                     <div className="mt-4 p-3 text-sm rounded-md bg-muted text-muted-foreground border border-white shadow-[0_0_10px_rgba(255,255,255,0.7)]">
