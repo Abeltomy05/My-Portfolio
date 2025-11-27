@@ -13,12 +13,9 @@ It highlights my skills, projects, and background as a MERN Stack developer.
 - 📱 Fully responsive design  
 
 ## Tech Stack 
-- Language: JavaScript, TypeScript  
+- Language: JavaScript  
 - Frontend: - React
-- State Management: Redux, Zustand
-- UI: CSS, SCSS, Tailwind CSS  
-- Backend: Node.js & Express  
-- Database: MongoDB, MySQL, PostgreSQL, Redis 
-- Deployment: Vercel / Render / AWS EC2 
+- UI: Tailwind CSS  
+- Deployment: Vercel
 
-🔗 [Visit my portfolio here](https://your-portfolio-link.com)
+🔗 [Visit my portfolio here](https://portfolio.abeltomy.site/)
